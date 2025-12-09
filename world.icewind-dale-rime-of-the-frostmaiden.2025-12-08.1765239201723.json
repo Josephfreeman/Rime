@@ -1,0 +1,25 @@
+{
+  "title": "Icewind Dale: Rime of the Frostmaiden",
+  "id": "world.icewind-dale-rime-of-the-frostmaiden.2025-12-08.1765239201723",
+  "system": "dnd5e",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "description": "",
+  "version": "0",
+  "relationships": {
+    "systems": [],
+    "requires": [],
+    "recommends": [],
+    "conflicts": [],
+    "flags": {}
+  },
+  "size": 4672728,
+  "note": "Porting",
+  "snapshotId": null,
+  "originalSize": 7504459,
+  "createdAt": 1765239201733,
+  "packageId": "icewind-dale-rime-of-the-frostmaiden",
+  "type": "world"
+}
